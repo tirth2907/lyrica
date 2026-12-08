@@ -1,0 +1,59 @@
+# Environment & Secret Keys
+.env
+.env.*
+!.env.example
+!.env.template
+*.env
+*secret*
+*Secret*
+*credential*
+*Credential*
+*apikey*
+*api_key*
+*APIKey*
+Secrets.swift
+APIKeys.swift
+Secrets.xcconfig
+google-services.json
+GoogleService-Info.plist
+
+# Certificates, Provisioning & Private Keys
+*.pem
+*.key
+*.p12
+*.p8
+*.cer
+*.crt
+*.der
+*.mobileprovision
+*.keystore
+*.jks
+id_rsa*
+id_ed25519*
+
+# Swift Package Manager & Build Artifacts
+.build/
+.swiftpm/
+Packages/
+dist/
+DerivedData/
+*.app/
+*.dmg
+*.pkg
+*.dSYM/
+*.dSYM
+
+# Xcode User State
+xcuserdata/
+*.xcuserstate
+*.moved-aside
+
+# macOS Finder & System Files
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+*.swp
+*.swo
+*~
+*.log

@@ -1,0 +1,20 @@
+{
+  "manifest_version": 3,
+  "name": "Lyrica YouTube Music Bridge",
+  "version": "1.0.0",
+  "description": "Connects YouTube Music (Browser & PWA) to the Lyrica macOS lyrics screensaver.",
+  "permissions": [],
+  "host_permissions": [
+    "http://127.0.0.1:48123/*"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "content_scripts": [
+    {
+      "matches": ["https://music.youtube.com/*"],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ]
+}
